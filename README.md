@@ -1,5 +1,7 @@
 # Warehouse Robot Control Lab
+## Live Wokwi Simulation
 
+[Click here to run the simulation](https://wokwi.com/projects/482822047627096065)
 ## Project Overview
 
 This project implements a simulated warehouse line-following robot controller on an **Arduino Uno** using **Arduino C++** and the **Wokwi** electronics simulator.
