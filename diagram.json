@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "author": "Warehouse Robot Control Lab",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 40,
+      "left": 160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "ultrasonic",
+      "top": -170,
+      "left": 200,
+      "attrs": {
+        "distance": "100"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnLeft",
+      "top": 290,
+      "left": 100,
+      "attrs": {
+        "color": "blue",
+        "label": "Left Sensor (D2)",
+        "bounce": "0",
+        "key": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnRight",
+      "top": 290,
+      "left": 290,
+      "attrs": {
+        "color": "blue",
+        "label": "Right Sensor (D3)",
+        "bounce": "0",
+        "key": "2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledLeft",
+      "top": 10,
+      "left": 510,
+      "attrs": {
+        "color": "green",
+        "label": "Left Motor (D5)"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resLeft",
+      "top": 80,
+      "left": 500,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledRight",
+      "top": 140,
+      "left": 510,
+      "attrs": {
+        "color": "green",
+        "label": "Right Motor (D6)"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resRight",
+      "top": 210,
+      "left": 500,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [ "ultrasonic:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "ultrasonic:GND", "uno:GND.2", "black", [ "v0" ] ],
+    [ "ultrasonic:TRIG", "uno:9", "orange", [ "v0" ] ],
+    [ "ultrasonic:ECHO", "uno:10", "yellow", [ "v0" ] ],
+    [ "btnLeft:1.l", "uno:2", "blue", [ "h0" ] ],
+    [ "btnLeft:2.l", "uno:GND.2", "black", [ "h0" ] ],
+    [ "btnRight:1.l", "uno:3", "purple", [ "h0" ] ],
+    [ "btnRight:2.l", "uno:GND.3", "black", [ "h0" ] ],
+    [ "uno:5", "resLeft:1", "green", [ "v0" ] ],
+    [ "resLeft:2", "ledLeft:A", "green", [ "h0" ] ],
+    [ "ledLeft:C", "uno:GND.1", "black", [ "v0" ] ],
+    [ "uno:6", "resRight:1", "cyan", [ "v0" ] ],
+    [ "resRight:2", "ledRight:A", "cyan", [ "h0" ] ],
+    [ "ledRight:C", "uno:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,3 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+# No external third-party libraries are required; this sketch uses only built-in Arduino Uno core APIs.
